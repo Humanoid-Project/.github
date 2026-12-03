@@ -19,9 +19,13 @@
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_rl_lab" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="1" align="center"> Manipulation </td>
+        <td colspan="1" rowspan="2" align="center"> Manipulation </td>
         <td><a href="https://github.com/Humanoid-Project/robonex_xr_teleoperate" target="_blank">robonex_xr_teleoperate</a> <br> Teleoperate RoboNex with XR devices </td>
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_xr_teleoperate" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+    </tr>
+    <tr>
+        <td><a href="https://github.com/Humanoid-Project/robonex_lerobot" target="_blank">robonex_lerobot</a> <br> LeRobot and LeIsaac imitation learning (ACT, SmolVLA) in Isaac Sim and on real arms, starting with the ROBOTIS OMX-AI </td>
+        <td align="center"><a href="https://github.com/Humanoid-Project/robonex_lerobot" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
     </tr>
     <tr>
         <td colspan="1" rowspan="1" align="center"> Perception </td>
