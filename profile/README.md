@@ -19,6 +19,16 @@
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_rl_lab" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
     </tr>
     <tr>
+        <td colspan="1" rowspan="1" align="center"> Manipulation </td>
+        <td><a href="https://github.com/Humanoid-Project/robonex_xr_teleoperate" target="_blank">robonex_xr_teleoperate</a> <br> Teleoperate RoboNex with XR devices </td>
+        <td align="center"><a href="https://github.com/Humanoid-Project/robonex_xr_teleoperate" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="1" align="center"> Perception </td>
+        <td><a href="https://github.com/Humanoid-Project/robonex_perception" target="_blank">robonex_perception</a> <br> RealSense D435i tools, PPE detection and visual SLAM (RTAB-Map) </td>
+        <td align="center"><a href="https://github.com/Humanoid-Project/robonex_perception" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+    </tr>
+    <tr>
         <td colspan="1" rowspan="1" align="center"> Robot Model </td>
         <td><a href="https://github.com/Humanoid-Project/robonex_description" target="_blank">robonex_description</a> <br> URDF, MuJoCo and Isaac models of RoboNex Ver.1&ndash;3 </td>
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_description" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
