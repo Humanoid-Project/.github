@@ -14,13 +14,9 @@
     <tbody>
     <tr><th> Title </th> <th>Description</th> <th>GitHub</th></tr>
     <tr>
-        <td colspan="1" rowspan="2" align="center"> Locomotion </td>
+        <td colspan="1" rowspan="1" align="center"> Locomotion </td>
         <td><a href="https://github.com/Humanoid-Project/robonex_rl_lab" target="_blank">robonex_rl_lab</a> <br> Walking RL and deployment </td>
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_rl_lab" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/Humanoid-Project/robonex_controller" target="_blank">robonex_controller</a> <br> Joystick control for walking </td>
-        <td align="center"><a href="https://github.com/Humanoid-Project/robonex_controller" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
     </tr>
     <tr>
         <td colspan="1" rowspan="2" align="center"> Manipulation </td>
@@ -49,6 +45,11 @@
     <tr>
         <td><a href="https://github.com/Humanoid-Project/robonex_sdk_python" target="_blank">robonex_sdk_python</a> <br> Python SDK </td>
         <td align="center"><a href="https://github.com/Humanoid-Project/robonex_sdk_python" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="1" align="center"> Tools </td>
+        <td><a href="https://github.com/Humanoid-Project/robonex_controller" target="_blank">robonex_controller</a> <br> Joystick control for walking </td>
+        <td align="center"><a href="https://github.com/Humanoid-Project/robonex_controller" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
     </tr>
     </tbody>
 </table>
